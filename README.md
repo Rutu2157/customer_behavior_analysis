@@ -81,4 +81,5 @@ The Power BI dashboard highlights :
    - Target high-revenue customer segments
 
 ✅ Conclusion :
+
 This project demonstrates a complete data analytics pipeline by integrating Python, SQL, and business intelligence tools to generate actionable insights from raw data. It reflects strong capabilities in data cleaning, exploratory data analysis, database querying, and visualization. Beyond technical execution, the project emphasizes the ability to transform complex datasets into meaningful insights that support real-world business decisions. The use of structured SQL queries and interactive dashboards ensures that findings are both accurate and easily interpretable by stakeholders. Additionally, it highlights practical experience in handling real-world, imperfect data, building efficient and scalable workflows, and applying analytical thinking to solve business problems. Overall, the project showcases end-to-end ownership of the analytics process along with effective communication of insights through dashboards and presentations, making it highly relevant for data analyst and business intelligence roles.
