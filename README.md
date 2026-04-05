@@ -1,13 +1,14 @@
 🛍️ Customer Shopping Behavior Analysis
 
 📌 Overview :
+
 This project analyzes customer shopping behavior using transactional data to uncover insights into spending patterns, product preferences, and customer segments.
 The workflow covers end-to-end data analytics, including data cleaning, exploratory analysis, SQL-based business queries, and dashboard visualization.
 
 📊 Dataset :
 -  Records: 3,900 transactions
 -  Features: 18 columns
-Key Data Includes:
+Key Data Includes :
  - Customer demographics (age, gender, location, subscription status)
  - Purchase details (product, category, amount, season)
  - Behavioral insights (discount usage, purchase frequency, ratings)
@@ -30,7 +31,7 @@ Key Data Includes:
   - Standardized column names (snake_case)
   - Removed redundant columns
     
- Created new features:
+ Created new features :
   - age_group
   - purchase_frequency_days
 
@@ -51,7 +52,7 @@ Key business questions answered:
 
 5. Data Visualization (Power BI) :
   - Built an interactive dashboard for insights
-Key visuals:
+Key visuals :
  - Revenue distribution
  - Customer segments
  - Product performance
@@ -59,7 +60,7 @@ Key visuals:
 
 
 📈 Dashboard :
-The Power BI dashboard highlights:
+The Power BI dashboard highlights :
   - Customer purchasing trends
   - High-value customer segments
   - Best-performing products
